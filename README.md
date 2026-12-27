@@ -1,29 +1,33 @@
 <div align="center">
 
-# 👋 Hi, I'm SweepHee
+# 👋 안녕하세요, SweepHee입니다
 
-[![Orca co-author](https://img.shields.io/badge/🐋_Orca-co--author-6d28d9?style=for-the-badge)](https://github.com/stablyai/orca/pull/81169) [![Shipped in v1.4.323](https://img.shields.io/badge/🚀_shipped_in-v1.4.323-15803d?style=for-the-badge)](https://github.com/stablyai/orca/releases/tag/v1.4.323) [![Orca stars](https://img.shields.io/github/stars/stablyai/orca?style=for-the-badge&label=⭐%20Orca&color=1d4ed8)](https://github.com/stablyai/orca)
+**백엔드부터 웹·앱까지 만드는 [미스터멘션](https://www.mrmention.co.kr) 개발자**
+
+<sub>Full-stack developer at MrMention, a monthly-stay and home-sharing platform in Korea</sub>
+
+![Java](https://img.shields.io/badge/Java-b07219?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 
 </div>
 
-## 🌱 Open Source
+## 💼 하는 일 · Work
 
-### 🐋 [Orca](https://github.com/stablyai/orca) (co-author)
+**미스터멘션** 한달살기·공유숙박 플랫폼을 만들고 있습니다.
 
-🇺🇸 **English**
-- 🐛 Reported that folder workspaces ignored the sidebar "Sort by" setting and submitted a fix ([#27239](https://github.com/stablyai/orca/pull/27239))
-- 🎉 A follow-up based on it was merged with co-author credit ([#81169](https://github.com/stablyai/orca/pull/81169)) and shipped in v1.4.323
+- ⚙️ **백엔드** 예약·결제·환불·정산, 숙소 검색 API (Java, Spring Boot)
+- 🗺️ **게스트 웹** 지도로 숙소 찾기, 예약·환불 화면 (Next.js, TypeScript)
+- 🧰 **백오피스** 숙소 승인·관리, 호스트용 화면 (JavaScript)
+- 📱 **게스트 앱** 지도 검색 화면 (Flutter)
 
-🇰🇷 **한국어**
-- 🐛 폴더 작업공간이 사이드바의 "정렬 기준" 설정을 따르지 않는 문제를 찾아 제보하고, 수정 코드를 제출했습니다 ([#27239](https://github.com/stablyai/orca/pull/27239))
-- 🎉 제 코드를 바탕으로 한 수정이 공동작성자 표기와 함께 머지되어 ([#81169](https://github.com/stablyai/orca/pull/81169)) v1.4.323에 정식 출시되었습니다
+<sub>I work across booking, payment and search APIs, the guest website, the back office and the mobile app.</sub>
 
-### ✨ Before & After
+## 🛠️ 만든 것들 · Side Projects
 
-"Sort by: Name" is selected in both. / 둘 다 정렬 기준을 "이름"으로 둔 화면입니다.
+- 🚦 **[SweepWatch](https://github.com/SweepHee/sweepwatch)** 배포 상태를 메뉴 막대에서 바로 보는 앱
+- ☀️ **[로그 모닝](https://github.com/SweepHee/log-morning-cloudwatch-desktop)** CloudWatch 로그를 백업하고 아침마다 확인하는 데스크톱 앱
+- 🧰 **[Sweep ToolBox](https://github.com/SweepHee/sweep-toolbox)** 파일 변환을 한곳에 모은 윈도우 도구
+- 🎮 **[desert-like](https://github.com/SweepHee/desert-like)** 데저트 스트라이크류 웹 게임
 
-| 😵 Before: 3 → 1 → 2 | 😎 After: 1 → 2 → 3 |
-|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/2588be8d-21fe-414b-aef7-e9916b77425c" alt="Before: folder workspaces ignore Sort by Name" width="400"> | <img src="https://github.com/user-attachments/assets/e0e9e2a6-5dec-4d11-9cee-fd3b4c5da816" alt="After: folder workspaces are sorted by name" width="400"> |
+## 🌱 오픈소스 · Open Source
 
-<div align="center"><sub>📸 Screenshots from my PR / 제 PR에 올린 화면입니다</sub></div>
+- 🐋 **[Orca](https://github.com/stablyai/orca)** 공동기여자 · Co-author ([#81169](https://github.com/stablyai/orca/pull/81169))
