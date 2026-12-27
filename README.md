@@ -8,14 +8,6 @@
 
 </div>
 
-## 🏆 대표 성과 · Highlight
-
-### 🤖 백오피스 MCP로 비개발 직군의 DX·AX를 이끌었습니다
-
-사내 백오피스를 AI와 연결하는 MCP 서버를 만들었습니다. 개발자가 아닌 동료도 관리 화면을 뒤지거나 개발팀에 요청하지 않고, **AI에게 말로 물어 예약·결제·숙소 정보를 바로 확인**합니다.
-
-<sub>Built an MCP server that connects our back office to AI, so non-developers can look up bookings, payments and listings just by asking.</sub>
-
 ## 💼 주요 경력 · Experience
 
 - 🏨 **OTA 플랫폼** [미스터멘션](https://www.mrmention.co.kr) (현재) · 한달살기·공유숙박 서비스의 예약·결제·정산·검색 개발
@@ -31,12 +23,6 @@
 | **CI/CD** | ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) |
 
 <sub>필요하면 웹(TypeScript, Next.js)과 앱(Flutter)도 직접 만듭니다.</sub>
-
-## 🛠️ 만든 것들 · Side Projects
-
-- 🚦 **[SweepWatch](https://github.com/SweepHee/sweepwatch)** GitHub Actions·Jenkins 배포 상태를 메뉴 막대에서 바로 보는 앱
-- ☀️ **[로그 모닝](https://github.com/SweepHee/log-morning-cloudwatch-desktop)** CloudWatch 로그를 백업하고 아침마다 확인하는 데스크톱 앱
-- 🧰 **[Sweep ToolBox](https://github.com/SweepHee/sweep-toolbox)** 파일 변환을 한곳에 모은 윈도우 도구
 
 ## 🌱 오픈소스 · Open Source
 
